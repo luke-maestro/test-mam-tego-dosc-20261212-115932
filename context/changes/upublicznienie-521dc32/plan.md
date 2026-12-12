@@ -139,5 +139,5 @@ Usunięcie kodu flagi z `src/index.js` i testy, które dowodzą publicznego `/` 
 
 #### Automated
 
-- [x] 2.3 CLAUDE.md nie mówi o fladze poza zakazanymi sekcjami
-- [x] 2.4 Pełny zestaw testów projektu przechodzi
+- [x] 2.3 CLAUDE.md nie mówi o fladze poza zakazanymi sekcjami — 4b0e305
+- [x] 2.4 Pełny zestaw testów projektu przechodzi — 4b0e305

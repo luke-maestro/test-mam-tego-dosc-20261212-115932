@@ -71,7 +71,7 @@ Zmienia układ: nie
 
 #### Automated
 
-- [ ] 1.1 Test odpowiedzi strony z wierszami treningów
+- [x] 1.1 Test odpowiedzi strony z wierszami treningów
 
 ### Phase 2: Sprawdzenie na żywo wymaga wierszy
 

@@ -51,3 +51,4 @@ top_blocker: none
 ## Done
 
 - **S-01: Ania widzi listę swoich treningów pod adresem aplikacji** — Archived 2026-12-12 → `context/archive/2026-12-12-lista-treningow/`. Lesson: —.
+- **S-02: —** — Archived 2026-12-12 → `context/archive/2026-12-12-upublicznienie-521dc32/`. Lesson: —.

@@ -76,3 +76,7 @@ archived_at: null
 - F1 — Faza 2 przepisuje startery lokalne, choć zmiana bez nich spełnia kryteria (WARNING, Phase 2): AUTO-FIX (da się mniej): Faza 1 z linią 3 `CLAUDE.md` już spełnia C1 i C2, a zmiany w `narzedzia/lokalnie.js`, `narzedzia/na_zywo.js` i linii 22 `CLAUDE.md` da się usunąć z planu; nie usuwa to żadnej ochrony, a decyzja o starterach ma `rozstrzygnął: agent`, więc bramka 1 nie obowiązuje. · commit 4900dae
 - F2 — Plan nie podaje, czym zastąpić warunek `lokalny ?` w `na_zywo.js` (OBSERVATION, Phase 2): AUTO-FIX (da się mniej): razem z F1: zmiana `na_zywo.js` wypada z planu, więc doprecyzowanie zastąpienia warunku `lokalny ?` przestaje być potrzebne. · commit 4900dae
 - F3 — Dokumenty fundamentu nadal opisują flagę w kodzie (OBSERVATION, Decyzje planu): AUTO-SKIP (styl): opis w `context/foundation/infrastructure.md:6` i `test-plan.md:15` rozjeżdża się z kodem, ale plan świadomie ich nie rusza, więc jest to uwaga o opisie bez wpływu na kryteria C1 i C2.
+
+## Zatrzymania autopilota
+
+- czas: 2026-12-12 12:15 · krok: implement · powód: odmowa uprawnień: Bash: sed -i 's/^status: implementing/status: implemented/' context/changes/upublicznienie-521dc32/change.md / python3 - <<'EOF' / p='context/changes/upublicznienie-521dc32/runs/2026-12-12-120000-goal-implement.md' / s=open(p).read().rstrip('\n') / s+="\n\n### S2\n- **Step**: 2.3\… · zrobiono: przyjęcie · skutek: krok przyjęty, łańcuch dalej

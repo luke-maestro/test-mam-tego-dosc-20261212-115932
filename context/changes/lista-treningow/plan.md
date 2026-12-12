@@ -71,11 +71,11 @@ Zmienia układ: nie
 
 #### Automated
 
-- [x] 1.1 Test odpowiedzi strony z wierszami treningów
+- [x] 1.1 Test odpowiedzi strony z wierszami treningów — e517001
 
 ### Phase 2: Sprawdzenie na żywo wymaga wierszy
 
 #### Automated
 
-- [ ] 2.1 Sprawdzenie na żywo wymaga wierszy treningów
-- [ ] 2.2 Pełny zestaw testów
+- [x] 2.1 Sprawdzenie na żywo wymaga wierszy treningów
+- [x] 2.2 Pełny zestaw testów

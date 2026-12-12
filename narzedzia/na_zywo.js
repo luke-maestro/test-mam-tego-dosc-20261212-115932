@@ -21,9 +21,12 @@ try {
   const odpowiedz = await fetch(new URL("/", adres), { headers: naglowki });
   const tekst = await odpowiedz.text();
   dowod = `strona: HTTP ${odpowiedz.status}`;
-  wynik = odpowiedz.status === 200 && tekst.includes("Dziennik treningów")
+  const maWiersze = /\d{4}-\d{2}-\d{2} · [^<·]+ · \d+ min/.test(tekst);
+  wynik = odpowiedz.status === 200 && maWiersze
     ? { wynik: "przeszło", powod: "strona odpowiada 200 z listą treningów" }
-    : { wynik: "nie przeszło", powod: `strona odpowiada HTTP ${odpowiedz.status}` };
+    : { wynik: "nie przeszło", powod: odpowiedz.status === 200
+      ? "strona odpowiada 200, ale bez wierszy treningów"
+      : `strona odpowiada HTTP ${odpowiedz.status}` };
 } catch (blad) {
   wynik = { wynik: "nie przeszło", powod: `brak odpowiedzi: ${blad.message}` };
 }

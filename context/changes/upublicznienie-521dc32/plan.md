@@ -132,12 +132,12 @@ Usunięcie kodu flagi z `src/index.js` i testy, które dowodzą publicznego `/` 
 
 #### Automated
 
-- [x] 1.1 Przypadki tej fazy przechodzą (cztery przypadki testów strony)
-- [x] 1.2 Kod flagi zniknął z Workera
+- [x] 1.1 Przypadki tej fazy przechodzą (cztery przypadki testów strony) — 20165bc
+- [x] 1.2 Kod flagi zniknął z Workera — 20165bc
 
 ### Phase 2: Dokumentacja zgodna z Workerem
 
 #### Automated
 
-- [ ] 2.3 CLAUDE.md nie mówi o fladze poza zakazanymi sekcjami
-- [ ] 2.4 Pełny zestaw testów projektu przechodzi
+- [x] 2.3 CLAUDE.md nie mówi o fladze poza zakazanymi sekcjami
+- [x] 2.4 Pełny zestaw testów projektu przechodzi

@@ -1,7 +1,7 @@
 ---
 change_id: upublicznienie-521dc32
 title: Zdjęcie ochrony pierwszej publikacji
-status: preparing
+status: planned
 created: 2026-12-12
 updated: 2026-12-12
 archived_at: null
@@ -62,3 +62,8 @@ archived_at: null
   - Odrzucone prostsze warianty: (a) zostawić kod flagi bez pola `ochrona` — martwy kod, który wciąż zwraca 404 bez linku; (b) zdjąć tylko sprawdzenie na `/`, a zostawić `/wejscie` — zostaje niepotrzebna ścieżka z sekretem
 - Najbliżej konfliktu: zasada „pierwsza publikacja za ochroną do »tak« właściciela”, przechodzi, bo »tak« jest zapisane programem dla commitu 521dc32.
 - Niezależny przegląd: 3 uwagi; poprawione: Po co przypięte do ryzyka S-01 i do „tak” Ani jako właścicielki, usunięte elementy „bez tego” (kryteria C3 i C4, zdanie w „Kogo dotyczy”, ograniczenie o CLAUDE.md, pierwsza decyzja z góry); brak luki w PRD wymagającej pytania, bo PRD nie zakazuje publicznego dostępu
+
+
+## Pytania do człowieka
+
+- rodzaj: zakres · krok: plan · pytanie: Czy `na_zywo.js` ma przestać wysyłać `X-Obejscie` do lokalnej instancji, a `lokalnie.js` przestać przekazywać `OBEJSCIE` (technika) · rekomendacja: tak, minimalnie, żeby sprawdzenie na żywo dowodziło scenariusza „bez nagłówka”, z poprawką linii 22 `CLAUDE.md`; nagłówki `NA_ZYWO_*` od autopilota zostają · wybór: rekomendacja · rozstrzygnął: agent

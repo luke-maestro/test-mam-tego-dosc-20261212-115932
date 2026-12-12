@@ -132,8 +132,8 @@ Usunięcie kodu flagi z `src/index.js` i testy, które dowodzą publicznego `/` 
 
 #### Automated
 
-- [ ] 1.1 Przypadki tej fazy przechodzą (cztery przypadki testów strony)
-- [ ] 1.2 Kod flagi zniknął z Workera
+- [x] 1.1 Przypadki tej fazy przechodzą (cztery przypadki testów strony)
+- [x] 1.2 Kod flagi zniknął z Workera
 
 ### Phase 2: Dokumentacja zgodna z Workerem
 

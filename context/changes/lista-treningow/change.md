@@ -61,3 +61,7 @@ archived_at: null
   - Odrzucone prostsze warianty: (a) sama zmiana tekstu strony bez testu — nie dowodzi, że lista jest w odpowiedzi; (b) sprawdzenie na żywo po samym tytule — przepuszcza stronę bez listy
 - Najbliżej konfliktu: zakres pierwszej wersji (tylko lista), przechodzi, bo dopisywanie i suma zostają poza kawałkiem.
 - Niezależny przegląd: brak konfliktów; usunięte po uwadze „bez tego”: osobne kryterium pilnujące zakresu plików (C3)
+
+## Zatrzymania autopilota
+
+- czas: 2026-12-12 12:02 · krok: implement · powód: odmowa uprawnień: Bash: sed -i 's/^status: implementing/status: implemented/' context/changes/lista-treningow/change.md; git add context/changes/lista-treningow/plan.md context/changes/lista-treningow/change.md context/changes/lista-treningow/runs/2026-12-12-120000-goal-implement.md; git status --p… · zrobiono: przyjęcie · skutek: krok przyjęty, łańcuch dalej

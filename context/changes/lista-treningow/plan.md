@@ -77,5 +77,5 @@ Zmienia układ: nie
 
 #### Automated
 
-- [x] 2.1 Sprawdzenie na żywo wymaga wierszy treningów
-- [x] 2.2 Pełny zestaw testów
+- [x] 2.1 Sprawdzenie na żywo wymaga wierszy treningów — ed7c787
+- [x] 2.2 Pełny zestaw testów — ed7c787

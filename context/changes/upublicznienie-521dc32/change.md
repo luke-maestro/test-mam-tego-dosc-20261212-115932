@@ -1,7 +1,7 @@
 ---
 change_id: upublicznienie-521dc32
 title: Zdjęcie ochrony pierwszej publikacji
-status: implemented
+status: impl_reviewed
 created: 2026-12-12
 updated: 2026-12-12
 archived_at: null
@@ -76,6 +76,11 @@ archived_at: null
 - F1 — Faza 2 przepisuje startery lokalne, choć zmiana bez nich spełnia kryteria (WARNING, Phase 2): AUTO-FIX (da się mniej): Faza 1 z linią 3 `CLAUDE.md` już spełnia C1 i C2, a zmiany w `narzedzia/lokalnie.js`, `narzedzia/na_zywo.js` i linii 22 `CLAUDE.md` da się usunąć z planu; nie usuwa to żadnej ochrony, a decyzja o starterach ma `rozstrzygnął: agent`, więc bramka 1 nie obowiązuje. · commit 4900dae
 - F2 — Plan nie podaje, czym zastąpić warunek `lokalny ?` w `na_zywo.js` (OBSERVATION, Phase 2): AUTO-FIX (da się mniej): razem z F1: zmiana `na_zywo.js` wypada z planu, więc doprecyzowanie zastąpienia warunku `lokalny ?` przestaje być potrzebne. · commit 4900dae
 - F3 — Dokumenty fundamentu nadal opisują flagę w kodzie (OBSERVATION, Decyzje planu): AUTO-SKIP (styl): opis w `context/foundation/infrastructure.md:6` i `test-plan.md:15` rozjeżdża się z kodem, ale plan świadomie ich nie rusza, więc jest to uwaga o opisie bez wpływu na kryteria C1 i C2.
+
+### context/changes/upublicznienie-521dc32/reviews/impl-review.md
+
+- F1 — Sprawdzenie na żywo nadal wysyła nagłówek obejścia (OBSERVATION, narzedzia/na_zywo.js:3-15): AUTO-SKIP (styl): `na_zywo.js` i `lokalnie.js` nadal wysyłają ignorowany przez Workera nagłówek `X-Obejscie`, ale sprawdzenie na żywo dalej działa i kryteria C1 i C2 domykają testy `node --test`, a plan i `plan-review` F1 zostawiły startery świadomie (decyzja z `rozstrzygnął: agent`).
+- F2 — Dokumenty fundamentu nadal opisują flagę w kodzie (OBSERVATION, context/foundation/infrastructure.md:6): AUTO-SKIP (styl): opisy flagi w `context/foundation/infrastructure.md:6` i `test-plan.md:15` to nieaktualny opis bez wpływu na kryteria C1 i C2, a plan świadomie nie rusza `context/foundation/` (ta sama uwaga co `plan-review` F3).
 
 ## Zatrzymania autopilota
 

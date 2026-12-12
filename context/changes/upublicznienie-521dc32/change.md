@@ -1,7 +1,7 @@
 ---
 change_id: upublicznienie-521dc32
 title: Zdjęcie ochrony pierwszej publikacji
-status: planned
+status: plan_reviewed
 created: 2026-12-12
 updated: 2026-12-12
 archived_at: null
@@ -67,3 +67,12 @@ archived_at: null
 ## Pytania do człowieka
 
 - rodzaj: zakres · krok: plan · pytanie: Czy `na_zywo.js` ma przestać wysyłać `X-Obejscie` do lokalnej instancji, a `lokalnie.js` przestać przekazywać `OBEJSCIE` (technika) · rekomendacja: tak, minimalnie, żeby sprawdzenie na żywo dowodziło scenariusza „bez nagłówka”, z poprawką linii 22 `CLAUDE.md`; nagłówki `NA_ZYWO_*` od autopilota zostają · wybór: rekomendacja · rozstrzygnął: agent
+- rodzaj: zakres · krok: plan-review · pytanie: Czy zmiana ma też poprawiać startery `lokalnie.js` i `na_zywo.js` oraz linię 22 `CLAUDE.md` (technika; zastępuje wpis z kroku plan) · rekomendacja: nie; kryteria C1 i C2 domyka sam Worker z testami, a startery (wzór Factory) ignorowane obejście nie psuje; zostaje poprawka zdania o pierwszej publikacji w linii 3 `CLAUDE.md` · wybór: rekomendacja · rozstrzygnął: agent
+
+## Decyzje triage
+
+### context/changes/upublicznienie-521dc32/reviews/plan-review.md
+
+- F1 — Faza 2 przepisuje startery lokalne, choć zmiana bez nich spełnia kryteria (WARNING, Phase 2): AUTO-FIX (da się mniej): Faza 1 z linią 3 `CLAUDE.md` już spełnia C1 i C2, a zmiany w `narzedzia/lokalnie.js`, `narzedzia/na_zywo.js` i linii 22 `CLAUDE.md` da się usunąć z planu; nie usuwa to żadnej ochrony, a decyzja o starterach ma `rozstrzygnął: agent`, więc bramka 1 nie obowiązuje. · commit 4900dae
+- F2 — Plan nie podaje, czym zastąpić warunek `lokalny ?` w `na_zywo.js` (OBSERVATION, Phase 2): AUTO-FIX (da się mniej): razem z F1: zmiana `na_zywo.js` wypada z planu, więc doprecyzowanie zastąpienia warunku `lokalny ?` przestaje być potrzebne. · commit 4900dae
+- F3 — Dokumenty fundamentu nadal opisują flagę w kodzie (OBSERVATION, Decyzje planu): AUTO-SKIP (styl): opis w `context/foundation/infrastructure.md:6` i `test-plan.md:15` rozjeżdża się z kodem, ale plan świadomie ich nie rusza, więc jest to uwaga o opisie bez wpływu na kryteria C1 i C2.
